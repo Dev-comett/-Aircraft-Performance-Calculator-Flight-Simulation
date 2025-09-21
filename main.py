@@ -262,3 +262,15 @@ def generate_pdf(df_main, df_sim, fig_main, fig_sim, performance_word):
 pdf_bytes = generate_pdf(csv_main, df_sim, fig, fig_sim, performance)
 st.download_button("Download PDF Report", data=pdf_bytes, file_name="aircraft_performance_report.pdf",
                    mime="application/pdf")
+
+
+# ------------------------------
+# Footer
+# ------------------------------
+st.markdown("""
+<hr style="height:2px;border:none;color:#1E90FF;background-color:#1E90FF;" />
+<div style='text-align: center; font-size:14px; color:#555; margin-top:10px;'>
+    🛠️Developed by <strong>Devansh Mishra</strong> | 
+    <a href='https://www.linkedin.com/in/dev-ice/' target='_blank'>LinkedIn</a>
+</div>
+""", unsafe_allow_html=True)
